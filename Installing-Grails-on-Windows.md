@@ -1,5 +1,3 @@
-# How to install Grails on Windows
-
 These are the steps I followed to get Grails running on my Windows 8 computer. Hopefully they should work for everyone.
 If you have any questions, just send a message on the slack.
 
