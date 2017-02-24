@@ -4,7 +4,6 @@ SQLite is an offline database management system to put in simple terms. What mak
 # Download the necessary files
 First off, you'll want to download the following files: [Database Manager Class](https://github.com/mkerr64/9bitDev/tree/master/Java%20Files), [SDBC Driver](https://github.com/mkerr64/9bitDev/blob/master/sqlite-jdbc-3.8.7.jar), and [SQLite database file](https://github.com/mkerr64/9bitDev/blob/master/user_data.db) 
 
-# Where to place the files
 ## The Database File(user_data.db)
 Place this in the src folder for the Java project
 
